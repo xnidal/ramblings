@@ -1,0 +1,35 @@
+- extracted from my server on originChats
+
+its not better than me yet
+id be surprised if it ever gets to that point
+cos the greatest advantage of humans is that we arent limited purpose and we have life experience yk
+so we make decisions over time
+ai makes descisions in the moment
+which means it struggles to see the big picture
+without significant prodding
+its why vibe slopped apps get so out of hand so quickly
+and why my css is 10k lines
+lmao
+
+but yea my opinion is that ai will always struggle on big picture thinking, at least until the ai companies start training for it
+and atp we are gonna have more to worry about
+cos ai with big picture thinking feels a lot closer to super intelligence than current ai
+and so we all die
+
+yk i think realistically the main thing that will stop ai from plotting against us long term is going to be the context limitations, since humans have incredible complex automatic recall compared to the primitive systems that ai harnesses implement
+you think about something and it kinda just pops to mind
+ai has no such equivalent, everything has to be passed in as text and it has to do manual tool calls to gather context
+the existing "todo" list systems are decent since they periodically inject the todo items into context so that the model doesnt lose what its doing
+but you cant really scale that up to the complexity of how the human brain processes context and memories
+context preservation so far has been one of the biggest issues with long term conversational ai and stuff like openclaw
+since you eventually have to start compressing things, and atp the ai models will just forget things happened, theres no emotional system to score memories on how long or how prevalent they should be
+nor a way to weight them based on how often they are accessed
+which are both things the human brain does automatically for you and very very well
+
+i dont think its possible to progress past the current "send a message and get a response" model before the models can reason at much much faster speeds and then you need to make it take individual smaller actions to type or input a single letter/keyboard key press
+more similar to how a human types
+since that could allow it to react to new messages as they come in between key presses, allow for it to think about a better way to answer and then modify its responses
+instead of generating a single block of text
+just it would be incredible inefficient compared with the current system
+only benefit would be reactivity
+huge tradeoff
